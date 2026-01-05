@@ -293,6 +293,13 @@ int main(){
     }
 } */
 
+/* 
+O/P 
+1______1
+12____21
+123__321
+12344321
+
 int main(){
     int n =4;
     for(int  i=0; i<n; i++){
@@ -307,4 +314,35 @@ int main(){
         }
         cout<<endl;
     }
+} */
+
+/* 
+O/P 
+1 
+2 3
+4 5 6
+7 8 9 10
+11 12 13 14 15
+
+int main(){
+    int n=5;
+    int a =0;
+    for(int i=0; i<n; i++){
+        for(int j=0;j<i+1; j++){
+            a = a+1;
+            cout<<a<<" ";
+        }
+        cout<<endl;
+    }
+} */
+
+/* 
+O/P 
+a b c d e f g h i j k l m n o p q r s t u v w x y z 
+int main(){
+    for (char c = 'a'; c <= 'z'; c++) {
+    cout << c << " ";
 }
+
+} */
+
