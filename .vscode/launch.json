@@ -8,8 +8,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": "c:/Users/himan/OneDrive/Desktop/DSA/Basics",
-      "program": "c:/Users/himan/OneDrive/Desktop/DSA/Basics/build/Debug/outDebug",
+      "cwd": "c:/Users/himan/OneDrive/Desktop/DSA/STL",
+      "program": "c:/Users/himan/OneDrive/Desktop/DSA/STL/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
