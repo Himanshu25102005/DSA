@@ -1,33 +1,20 @@
 #include <iostream>
-#include <cmath>
-#include <stack>
 using namespace std;
 
-int rev_no(int n)
-{
-    int r = 0;
-    stack<int> v;
-    int num = 0;
-    int a = 0;
-    int c = 0;
-    while (n != 0)
-    {
-        r = n % 10;
-        n = n / 10;
-        v.push(r);
+void rev(int n){
+    int rev = 0;
+    int r= 0;
+    int temp = n;
+    while(n!=0){
+        r = n%10;
+        n = n/10;
+        rev = (rev*10)+r;
     }
-    for (int i = 0; i < v.size(); i++)
-    {
-        c = v.top();
-        a = c * pow(10, i);
-        num = num + a;
-        v.pop();
-    }
-    return num;
+
+    cout<< "The reverse of "<<temp<<" is "<<rev;
 }
 
-int main()
-{
-    int n = 1898;
-    cout << rev_no(n);
+int main(){
+    int n =123;
+    rev(n);
 }
