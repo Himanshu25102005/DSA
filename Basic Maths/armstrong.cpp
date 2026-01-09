@@ -14,7 +14,7 @@ bool armstrong(int n)
     {
         return true;
     }
-
+ 
     while (n != 0)
     {
         r = n % 10;
