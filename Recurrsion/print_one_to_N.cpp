@@ -1,19 +1,22 @@
 #include <iostream>
 using namespace std;
 
-int print(int n)
-{
-    int count = 1;
-    cout << count;
-    count++;
-    print(count);
+void print(int n ){
+    if(n==0 || n<0){
+        cout<<"Enter a valid number";
+        return;
+    }
+    else if(n>0){
+        print(n-1);
+    }
+
+    cout<<n<<endl;
 }
 
-int main()
-{
+int main(){
     int n;
-    cout << "Enter the value of N ";
-    cin >> n;
+    cout<<"Enter how many numbers you want to print:"<<endl;
+    cin>>n;
 
     print(n);
 }
