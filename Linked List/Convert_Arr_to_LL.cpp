@@ -1,19 +1,20 @@
 #include <bits/stdc++.h>
 using namespace std;
 
-class Node{
-    public:
+class Node
+{
+public:
     int data;
-    Node* next;
+    Node *next;
 
-    public:
-    Node(int data1, Node* n)
+public:
+    Node(int data1, Node *n)
     {
         data = data1;
         next = n;
     }
 
-    public:
+public:
     Node(int data1)
     {
         data = data1;
@@ -21,13 +22,14 @@ class Node{
     }
 };
 
-Node* convertoLL(vector<int> &arr)
+Node *convertoLL(vector<int> &arr)
 {
-    Node* head = new Node(arr[0]);
-    Node* mover = head;
+    Node *head = new Node(arr[0]);
+    Node *mover = head;
 
-    for(int i =1; i<arr.size(); i++){
-        Node* temp = new Node(arr[i]);
+    for (int i = 1; i < arr.size(); i++)
+    {
+        Node *temp = new Node(arr[i]);
         mover->next = temp;
         mover = temp;
     }
@@ -37,7 +39,7 @@ Node* convertoLL(vector<int> &arr)
 
 int main()
 {
-    vector<int> v = {21,2,3,4,5,6};
+    vector<int> v = {21, 2, 3, 4, 5, 6};
     Node *y = convertoLL(v);
-    cout<<y->data; 
+    cout << y->data;
 }
