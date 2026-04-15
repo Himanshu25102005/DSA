@@ -37,8 +37,9 @@ Node *convertoLL(vector<int> &arr)
     return head;
 }
 
-int sizeCheck(Node* y){
-    Node* temp = y;
+int sizeCheck(Node *y)
+{
+    Node *temp = y;
     int count = 0;
     while (temp != nullptr)
     {
@@ -48,27 +49,26 @@ int sizeCheck(Node* y){
     return count;
 }
 
-bool check_Val_in_LL(Node* y, int val) {
-    Node* temp = y;
+bool check_Val_in_LL(Node *y, int val)
+{
+    Node *temp = y;
     while (temp != nullptr)
     {
-       if(temp->data==val) return true;
-       temp = temp->next;
+        if (temp->data == val)
+            return true;
+        temp = temp->next;
     }
     return false;
 }
-
-
 
 int main()
 {
     vector<int> v = {21, 2, 3, 4, 5, 6};
     Node *y = convertoLL(v);
-    int size= sizeCheck(y);
-    cout<<"size = "<<size<<endl;
+    int size = sizeCheck(y);
+    cout << "size = " << size << endl;
 
     int val = 21;
-    bool a =  check_Val_in_LL(y, val);
-    cout<<"value found = "<<a<<endl;
-    
+    bool a = check_Val_in_LL(y, val);
+    cout << "value found = " << a << endl;
 }

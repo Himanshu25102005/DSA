@@ -23,7 +23,7 @@ public:
 };
 
 Node *convertoLL(vector<int> &arr)
-{ 
+{
     Node *head = new Node(arr[0]);
     Node *mover = head;
 
@@ -40,11 +40,11 @@ Node *convertoLL(vector<int> &arr)
 int main()
 {
     vector<int> v = {21, 2, 3, 4, 5, 6};
-    Node* y = convertoLL(v);
-    Node* temp = y;
-    while(temp!=nullptr)
+    Node *y = convertoLL(v);
+    Node *temp = y;
+    while (temp != nullptr)
     {
-        cout<<temp->data<<" ";
+        cout << temp->data << " ";
         temp = temp->next;
     }
 }
