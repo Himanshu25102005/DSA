@@ -15,7 +15,7 @@ public:
         prev = nullptr;
     }
 
-    node(int val, node* next1, node* prev1)
+    node(int val, node *next1, node *prev1)
     {
         data = val;
         next = next1;
@@ -23,18 +23,18 @@ public:
     }
 };
 
-node* conv2Dll(vector<int> &v)
+node *conv2Dll(vector<int> &v)
 {
-    if(v.size()==0)
+    if (v.size() == 0)
     {
         return nullptr;
     }
-    node* head = new node(v[0]);
-    node* temp = head;
+    node *head = new node(v[0]);
+    node *temp = head;
 
-    for(int i =1; i<v.size(); i++)
+    for (int i = 1; i < v.size(); i++)
     {
-        node* n = new node(v[i]);
+        node *n = new node(v[i]);
         temp->next = n;
         n->prev = temp;
         temp = temp->next;
@@ -43,9 +43,9 @@ node* conv2Dll(vector<int> &v)
     return head;
 }
 
-int main() 
+int main()
 {
-    vector<int> v = {1,2,3,4,5};
+    vector<int> v = {1, 2, 3, 4, 5};
     node *dll = conv2Dll(v);
-    cout<<dll;
+    cout << dll->data;
 }
