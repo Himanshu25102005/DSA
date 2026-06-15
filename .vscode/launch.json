@@ -8,8 +8,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": "c:/Users/himan/OneDrive/Desktop/DSA/STL",
-      "program": "c:/Users/himan/OneDrive/Desktop/DSA/STL/build/Debug/outDebug",
+      "cwd": "c:/Users/himan/OneDrive/Desktop/DSA/Recursion",
+      "program": "c:/Users/himan/OneDrive/Desktop/DSA/Recursion/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
