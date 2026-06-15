@@ -19,13 +19,14 @@ int func(int n)
         return 1;
     }
 
-    int ans1 = func(n-1);
-    int ans2 = func(n-2);
-    return ans1+ans2;
+    int ans1 = func(n - 1);
+    int ans2 = func(n - 2);
+    return ans1 + ans2;
 }
 
- int main(){
+int main()
+{
     int n = 6;
-    vector <int> v = {0,1};
-    cout<<func(n);
- }
+    vector<int> v = {0, 1};
+    cout << func(n);
+}
