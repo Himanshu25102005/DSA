@@ -33,8 +33,8 @@ void func(vector<int> &arr, int n, int target, vector<int> &diary, vector<vector
 
 int main()
 {
-    vector<int> arr = {2};
-    int target = 1;
+    vector<int> arr = {10,1,2,7,6,1,5};
+    int target = 8;
     vector<int> diary = {};
     vector<vector<int>> res = {};
     int n = 0;
