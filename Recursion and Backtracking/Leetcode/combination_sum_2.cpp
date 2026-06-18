@@ -45,7 +45,6 @@ int main()
     
     func(arr, n, idx, target, sum, diary, res);
     
-    // Clean printing format
     for (int i = 0; i < res.size(); i++)
     {
         cout << "[ ";
