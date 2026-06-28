@@ -14,7 +14,7 @@ int main(){
 
     cout<<"done"<<endl;
 
-    //precompute
+
     map<int, int> mpp;
     for(int i =0; i<n; i++){
         mpp[arr[i]]++;
