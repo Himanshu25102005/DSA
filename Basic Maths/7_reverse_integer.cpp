@@ -1,20 +1,26 @@
-class Solution:
-    def reverse(self, x: int) -> int:
-        INT_MAX = 2**31 - 1
-        INT_MIN = -2**31
+class Solution {
+public:
+    int reverse(int x) {
+        int result = 0;
 
-        result = 0
-        sign = -1 if x < 0 else 1
-        x = abs(x)
+        while (x != 0) {
+            int digit = x % 10;
+            x /= 10;
 
-        while x != 0:
-            digit = x % 10
-            x //= 10
+            // Check for overflow before multiplying by 10
+            if (result > INT_MAX / 10 ||
+                (result == INT_MAX / 10 && digit > 7)) {
+                return 0;
+            }
 
-            # Check overflow before result * 10 + digit
-            if result > (INT_MAX - digit) // 10:
-                return 0
+            if (result < INT_MIN / 10 ||
+                (result == INT_MIN / 10 && digit < -8)) {
+                return 0;
+            }
 
-            result = result * 10 + digit
+            result = result * 10 + digit;
+        }
 
-        return sign * result
+        return result;
+    }
+};
